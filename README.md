@@ -1,47 +1,20 @@
-# React + TypeScript + Vite
+# Sentinel AI – Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, dark‑themed, **full‑screen landing page** for the AI‑driven security company **Sentinel AI**. Built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **shadcn/ui**, it showcases:
 
-Currently, two official plugins are available:
+- **3‑D background** using `@splinetool/react-spline` for an immersive hero section.
+- **Responsive navigation** with a hamburger menu on mobile.
+- **Service cards** highlighting AI‑powered surveillance, zero‑trust architecture, and smart access control.
+- **Animated stats** counters.
+- **About section** with company values (Precision, Velocity, Trust).
+- **Project case studies** with visual tags.
+- **Team showcase** with hover effects.
+- **Contact form** (validated, glass‑style inputs) and contact information.
+- **Footer** with social icons (LinkedIn, GitHub).
+- **Scroll‑triggered reveal animations**, subtle grid background, glowing orbs, and glass‑morphism UI elements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The design follows a dark charcoal palette with a vivid green accent, using the **Sora** font (weights 300‑700) loaded from Google Fonts. All sections are fully responsive and include smooth scroll behavior.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
 
 You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
